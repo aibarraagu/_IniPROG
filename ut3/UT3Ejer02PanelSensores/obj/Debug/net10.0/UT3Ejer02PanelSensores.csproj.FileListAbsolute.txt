@@ -1,0 +1,15 @@
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\bin\Debug\net10.0\UT3Ejer02PanelSensores.exe
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\bin\Debug\net10.0\UT3Ejer02PanelSensores.deps.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\bin\Debug\net10.0\UT3Ejer02PanelSensores.runtimeconfig.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\bin\Debug\net10.0\UT3Ejer02PanelSensores.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\bin\Debug\net10.0\UT3Ejer02PanelSensores.pdb
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.GeneratedMSBuildEditorConfig.editorconfig
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.AssemblyInfoInputs.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.AssemblyInfo.cs
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.csproj.CoreCompileInputs.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.sourcelink.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\refint\UT3Ejer02PanelSensores.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.pdb
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\UT3Ejer02PanelSensores.genruntimeconfig.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer02PanelSensores\obj\Debug\net10.0\ref\UT3Ejer02PanelSensores.dll

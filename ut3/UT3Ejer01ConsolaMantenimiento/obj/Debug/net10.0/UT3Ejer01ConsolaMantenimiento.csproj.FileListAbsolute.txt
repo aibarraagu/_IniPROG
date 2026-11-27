@@ -1,0 +1,15 @@
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\bin\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.exe
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\bin\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.deps.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\bin\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.runtimeconfig.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\bin\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\bin\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.pdb
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.GeneratedMSBuildEditorConfig.editorconfig
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.AssemblyInfoInputs.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.AssemblyInfo.cs
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.csproj.CoreCompileInputs.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.sourcelink.json
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\refint\UT3Ejer01ConsolaMantenimiento.dll
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.pdb
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\UT3Ejer01ConsolaMantenimiento.genruntimeconfig.cache
+C:\datos\Pictures\_IniPROG\ut3\UT3Ejer01ConsolaMantenimiento\obj\Debug\net10.0\ref\UT3Ejer01ConsolaMantenimiento.dll

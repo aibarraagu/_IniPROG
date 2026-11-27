@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UT3Ejer02PanelSensores/1.0.0": {
+        "runtime": {
+          "UT3Ejer02PanelSensores.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UT3Ejer02PanelSensores/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
